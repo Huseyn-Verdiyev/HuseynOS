@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🛡️ HuseynOS</h1>
+  <h1>🦀 HuseynOS</h1>
   <p><strong>A modern, formally-inspired 64-bit operating system built entirely from scratch in Rust, leveraging a pure microkernel architecture for maximum safety and efficiency.</strong></p>
   
   ![HuseynOS Demonstration](demo.gif)
@@ -9,7 +9,7 @@
 
 ---
 
-## 🏗️ How It Was Built
+## How I Built
 
 I built this project **100% from scratch**. I didn't use any external OS templates, and I didn't even use the Rust standard library (`#![no_std]`). Everything you see—from the boot process and memory allocation to the graphical interface—was coded from the ground up.
 
@@ -19,7 +19,7 @@ I built this project **100% from scratch**. I didn't use any external OS templat
 
 ---
 
-## ✨ Features So Far (Phase 9)
+## Features in My Mind (Phase 9)
 
 * **Preemptive Multitasking:** The OS uses the hardware timer (PIT) to forcefully pause and switch between running programs, so they don't have to wait for each other.
 * **Working Desktop Environment:** You can drag windows around by their title bars, click on them to bring them to the front (Z-order focus), and close them safely using IPC messages.
@@ -28,7 +28,7 @@ I built this project **100% from scratch**. I didn't use any external OS templat
 
 ---
 
-## 🧠 Tech Stack
+## Tech Stack
 
 * **Language:** Rust (Nightly, `#![no_std]`)
 * **Bootloader:** Limine
@@ -38,7 +38,7 @@ I built this project **100% from scratch**. I didn't use any external OS templat
 
 ---
 
-## 🛠️ How to Run It
+## How to Run It
 
 Want to try it yourself? Just make sure you have Rust, Python, and QEMU installed.
 
@@ -54,7 +54,7 @@ python build.py run
 
 ---
 
-## 🗺️ What's Next?
+## What's Next?
 
 I've got big plans for the future of HuseynOS:
 * Adding real hard drive support (FAT32 and ext4).
@@ -64,7 +64,7 @@ I've got big plans for the future of HuseynOS:
 
 ---
 
-## 👤 Author
+## Author
 
 Developed by **Huseyn Verdiyev** (Baku, Azerbaijan).  
 Systems enthusiast passionate about operating system kernels, compiler design, and bare-metal architectures.
